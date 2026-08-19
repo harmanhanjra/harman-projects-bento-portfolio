@@ -1,0 +1,1 @@
+import type { Metadata } from "next";import "./globals.css";export const metadata: Metadata={title:"Projects Bento Portfolio — Harman Hanjra",description:"A modular visual index of the projects Harman is building and learning from."};export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="en"><body>{children}</body></html>}
